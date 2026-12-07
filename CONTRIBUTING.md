@@ -44,4 +44,4 @@ npm run build
 
 ## License
 
-By contributing, you agree your contributions are licensed under MIT.
+By contributing, you agree your contributions are licensed under Apache-2.0.

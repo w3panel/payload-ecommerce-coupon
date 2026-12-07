@@ -16,7 +16,7 @@
   "bugs": {
     "url": "https://github.com/technewwings/payload-ecommerce-coupon/issues"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "wtree",
   "repository": {
     "type": "git",
@@ -25,7 +25,8 @@
   "files": [
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "NOTICE"
   ],
   "type": "module",
   "main": "./dist/index.js",
