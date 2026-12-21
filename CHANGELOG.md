@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Behaviour change:** `/coupons/apply` returns `404 Cart not found` when the caller is anonymous without a cart `secret`, or cannot read the cart (was: applied the code).
 - **Behaviour change:** setting `appliedCoupon` / `appliedReferralCode` to a new code outside the plugin endpoints is reverted (the field keeps its previous value). Clearing a code still works. Admins (`access.isAdmin` returns `true`) are exempt; trusted server code can set `req.context[ALLOW_CART_CODE_WRITE_CONTEXT_KEY] = true`.
+- The README and `package.json` link to [TechNewWings open source](https://technewwings.com/open-source)
 
 ### Fixed
 

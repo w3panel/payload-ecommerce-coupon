@@ -17,7 +17,10 @@
     "url": "https://github.com/technewwings/payload-ecommerce-coupon/issues"
   },
   "license": "Apache-2.0",
-  "author": "wtree",
+  "author": {
+    "name": "wtree",
+    "url": "https://technewwings.com/open-source"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/technewwings/payload-ecommerce-coupon.git"
