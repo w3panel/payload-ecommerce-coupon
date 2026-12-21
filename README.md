@@ -8,6 +8,8 @@ Production-ready coupon and referral plugin for **Payload CMS** + **@payloadcms/
 
 ---
 
+Part of [TechNewWings open source](https://technewwings.com/open-source): Payload CMS plugins and tools built and maintained by TechNewWings.
+
 ## Why this version
 
 This release removes hard assumptions and gives you explicit control:
